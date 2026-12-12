@@ -23,8 +23,9 @@ In this task, we will create a Windows Server 2025 Datacenter virtual machine.
     | Resource group | Click on **Create new** <br /> Name: **12-secure-network** |
     | Virtual machine name | **SimpleWinVM** |
     | Region | **(US) East US**|
+    | Availability options | **No infrastructure redundancy required** |
     | Image | **Windows Server 2025 Datacenter - x64 Gen2**|
-    | Size | **Standard D2s v3**|
+    | Size | **Standard D2ls V5**|
     | Administrator account username | **azureuser** |
     | Administrator account password | **Pa$$w0rd1234**|
     | Inbound port rules | **None**|
@@ -88,7 +89,7 @@ In this task, we will allow RDP traffic to the virtual machine by configuring an
 
 4. On the virtual machine blade, scroll down to the **Networking** section, click on **Network settings**, and notice the inbound rules for the **myNSGSecure (attached to network interface: myVMNic)** network security group denies all inbound traffic except traffic within the virtual network and load balancer probes.
 
-5. On the **Inbound port rules** tab, click **Add inbound port rule** . Click **Add** when you are done. 
+5. On the **Inbound port rules** tab, click **+ Create port rule** and select **Inbound port rule**. 
 
     | Setting | Value |
     | -- | -- |
@@ -117,11 +118,11 @@ In this task, we will create a NSG outbound port rule that will deny Internet ac
 
 4. Back in the Azure portal, navigate back to the blade of the **SimpleWinVM** virtual machine. 
 
-5. Under **Networking**, click **Networking settings**, and scroll down to the section **Outbound port rules**.
+5. Under **Networking**, click **Networking settings**.
 
 6. Notice there is a rule, **AllowInternetOutbound**. This a default rule and cannot be removed. 
 
-7. Click **Create port rule** and select **Add outbound port rule** and configure a new outbound security rule with a higher priority that will deny internet traffic. Click **Add** when you are finished. 
+7. Click **+ Create port rule** and select **Add outbound port rule** and configure a new outbound security rule with a higher priority that will deny internet traffic. Click **Add** when you are finished. 
 
     | Setting | Value |
     | -- | -- |

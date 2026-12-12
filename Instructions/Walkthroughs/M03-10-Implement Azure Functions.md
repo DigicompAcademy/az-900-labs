@@ -15,7 +15,7 @@ In this task, we will create a Function app.
 
 2. In the **Search** bar at the top of the portal, search for and select **Function App** and then, from the **Function App** blade, click **+ Create**.
 
-3. Select the **Consumption** Hosting Plan. 
+3. Select the **Flex Consumption** Hosting Plan. 
 
 4. On the **Basic** tab of the **Function App** blade, specify the following settings (replace **xxxx** in the name of the function with letters and digits such that the name is globally unique and leave all other settings with their default values): 
 
@@ -24,8 +24,8 @@ In this task, we will create a Function app.
     | Subscription | **Keep default supplied** |
     | Resource group | Click on **Create new** <br /> Name: **10-function** |
     | Function App name | **function-xxxx** |
-    | Runtime stack | **Powershell Core** |
-    | Version | **7.4** |
+    | Runtime stack | **Powershell** |
+    | Version | **7.6** |
     | Region | **East US 2** |
 
     **Note** - Remember to change the **xxxx** so that it makes a unique **Function App name**
