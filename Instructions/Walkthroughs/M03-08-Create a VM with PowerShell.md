@@ -12,7 +12,7 @@ In this walk-through, we will configure the Cloud Shell, use Azure PowerShell mo
 In this task, we will configure Cloud Shell. 
 
 1. Sign in to the [Azure portal](https://portal.azure.com).** You can find your login credentials within the resources tab (directly next to this Instructions tab!)
-**
+
 2. From the Azure portal, open the **Azure Cloud Shell** by clicking on the icon in the top right of the Azure Portal.
 
     ![Screenshot of Azure Portal Azure Cloud Shell icon.](../images/M03-0801.png)

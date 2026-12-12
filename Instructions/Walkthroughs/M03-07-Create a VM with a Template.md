@@ -21,10 +21,13 @@ In this task, we will browse the Azure QuickStart gallery and deploy a template 
 
 4. Click **Edit template**. The Resource Manager template format uses the JSON format. Review the parameters and variables.  Then locate the parameter for virtual machine name. Change the **vmName** to **myVMTemplate**. Next locate the the parameter for **vmSize** and change it to **Standard_D2s_v3**. **Save** your changes. 
 
-    ![Screenshot of the template with the VM name change highlilghted.](../images/M03-0708.png)
+    ![Screenshot of the template with updates storage account kunde](../images/M03-0708.png)
+
+5. Locate the resource StorageAccountName and replace the parameter *kind* andchange it to *StorageV2*.
+![Screenshot of the template with the VM name change highlilghted.](../images/M03-0709.png)
 
 
-5. Now configure the parameters required by the template (replace ***xxxx*** in the DNS label prefix with letters and digits such that the label is globally unique). Leave the defaults for everything else. 
+6. Now configure the parameters required by the template (replace ***xxxx*** in the DNS label prefix with letters and digits such that the label is globally unique). Leave the defaults for everything else. 
 
     | Setting| Value|
     |----|----|
@@ -33,13 +36,12 @@ In this task, we will browse the Azure QuickStart gallery and deploy a template 
     | Region | Keep default |
     | Admin username | **azureuser** |
     | Admin password | **Pa$$w0rd1234** |
-    | DNS label prefix | **myvmtemplatexxxx** (Replace **xxxx** with random 4 digits. Do not use 1234.) |
     | OS version | **2022-datacenter-azure-edition** |
 
 
-6. Click **Review + Create**.
+7. Click **Review + Create**.
 
-7. Monitor your deployment. 
+8. Monitor your deployment. 
 
 # Task 2: Verify and monitor your virtual machine deployment
 
@@ -59,12 +61,10 @@ In this task, we will verify the virtual machine deployed correctly.
 
     ![Screenshot of the virtual machine monitoring charts.](../images/M03-0703.png)
 
-5. Click on any chart. Note that you can **Add metric** and change the chart type.
+5. Return to the **Overview** blade. (slide toggle bar left)
+6. Click on the **Activity log** (left pane). Activity logs record such events as creation or modification of resources. 
 
-6. Return to the **Overview** blade. (slide toggle bar left)
-7. Click on the **Activity log** (left pane). Activity logs record such events as creation or modification of resources. 
-
-8. Click **Add filter**, and experiment with searching for different event types and operations. 
+7. Click **Add filter**, and experiment with searching for different event types and operations. 
 
     ![Screenshot of the Add filters page with Event type selected.](../images/M03-0704.png)
 
