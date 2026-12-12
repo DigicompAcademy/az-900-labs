@@ -14,7 +14,7 @@ In this task, we will create a SQL database based on the AdventureWorksLT sample
 
 1. Sign in to the Azure portal at [**https://portal.azure.com**](https://portal.azure.com).
 
-2. From the **All services** blade, search for and select **Azure SQL Database**, and then click **+ Create**. 
+2. From the **All services** blade, search for and select **Azure SQL Database**, and then click **+ Create** and select **SQL database**
 
 3. On the **Basics** tab, fill in this information.  
 
@@ -25,7 +25,7 @@ In this task, we will create a SQL database based on the AdventureWorksLT sample
     | Database name| **db1** | 
     | Server | Select **Create new** (A new mask will open)|
     | Server name | **sqlserverxxxx** (must be unique) | 
-    | Location | **(US) West US 2** |
+    | Location | **(Europe) Sweden Central** |
     | Authentication method | **Use SQL authentication** |
     | Server admin login | **sqluser** |
     | Password | **Pa$$w0rd1234** |

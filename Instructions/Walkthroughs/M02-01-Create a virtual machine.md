@@ -24,7 +24,7 @@ In this walkthrough, we will create a virtual machine in the Azure portal, conne
     | Region | **(US) East US**|
     | Availability options | No infrastructure redundancy options required|
     | Image | **Windows Server 2025 Datacenter - x64 Gen2**|
-    | Size | **Standard D2s v3**|
+    | Size | **Standard D2s v5**|
     | Administrator account username | **azureuser** |
     | Administrator account password (type in carefully!) | **Pa$$w0rd1234**|
     | Inbound port rules - | **Allow select ports **|
